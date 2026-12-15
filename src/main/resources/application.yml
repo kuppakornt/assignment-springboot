@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: assignment
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8080
+  shutdown: graceful
+
+app:
+  user-store:
+    max-capacity: 10000
+
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX} %-5level [${spring.application.name:assignment},%X{traceId:-NO_TRACE},%X{action:-SYSTEM}] [%thread] %logger{36} - %msg%n"
+  level:
+    root: INFO
+    com.example.assignment: DEBUG
